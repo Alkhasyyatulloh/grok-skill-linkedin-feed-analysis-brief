@@ -1,5 +1,9 @@
 # Linkedin Feed Analysis Brief Skill for Grok
 
+![Animated demo](demo.gif)
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A LinkedIn feed analysis brief skill for Grok that analyzes a LinkedIn feed for topics worth a substantive, non-spammy response.
 
 This LinkedIn feed analysis brief is for creators and builders who use Grok and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable LinkedIn feed analysis brief workflow instead of improvising each time.
